@@ -1,0 +1,7 @@
+panel,bar,file_values,reproduced_cells,file_mean,file_mean_minus_se,file_mean_plus_se,published_bar_top,published_lower_cap,published_upper_cap,largest_difference,tolerance,agree,normal_mean_parameter,bar_top_minus_parameter
+MSE,Linear,14,14,2.8509,2.5420,3.1598,2.8405,2.5354,3.1546,0.0104,0.0119,yes,2.88,-0.0395
+MSE,Random forest,14,14,1.5256,1.3554,1.6957,1.5192,1.3592,1.6910,0.0063,0.0119,yes,1.45,0.0692
+MSE,ResNet-50,14,14,1.0305,0.9132,1.1477,1.0215,0.9030,1.1430,0.0102,0.0119,yes,1.17,-0.1485
+Pearson r,Linear,14,14,0.1019,0.0452,0.1586,0.1012,0.0441,0.1589,0.0011,0.0022,yes,0.11,-0.0088
+Pearson r,Random forest,14,14,0.3340,0.2753,0.3927,0.3340,0.2753,0.3922,0.0004,0.0022,yes,0.33,0.0040
+Pearson r,ResNet-50,14,14,0.5106,0.4589,0.5623,0.5103,0.4604,0.5641,0.0018,0.0022,yes,0.46,0.0503
