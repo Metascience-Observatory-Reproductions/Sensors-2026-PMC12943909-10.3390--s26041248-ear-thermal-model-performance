@@ -261,6 +261,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and diff for every cell |
 | `checks.py` | column summaries, the paper's *t*-tests recomputed, ranges, precision, Figure 5 comparison |
 | `make_overlays.py` | reads Figure 5 from the article PDF (in `sources/`, not committed) and writes the overlay and `figure_comparison.csv` |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | Figure 5 bar and cap readings against the table's mean ± SE |
 | `overlays/figure_5_overlay.png` | Figure 5 as published, and with the table's mean ± SE drawn on top |
 | `requirements.txt` | Python packages |
@@ -272,7 +273,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py   # needs the article PDF at sources/pmc/PMC12943909.1.pdf
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
